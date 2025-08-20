@@ -1,0 +1,18 @@
+ # program to create a list of square values of numbers 
+# between specified ranges and separate odd and even values
+
+# take user input for range
+start = int(input("Enter the starting number of range: "))
+end = int(input("Enter the ending number of range: "))
+
+# generate squares
+squares = [num**2 for num in range(start, end+1)]
+
+# separate odd and even squares
+even_squares = [sq for sq in squares if sq % 2 == 0]
+odd_squares = [sq for sq in squares if sq % 2 != 0]
+
+# display results
+print("\nAll square values:", squares)
+print("Even square values:", even_squares)
+print("Odd square values:", odd_squares)
